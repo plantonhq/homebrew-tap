@@ -1,6 +1,6 @@
 cask "planton-os-desktop" do
-  version "v0.0.164"
-  sha256 "2c2fe41ab1a1b46398c561654034ecaebb09747bb913b11ece5557f1ef4cf991"
+  version "v0.0.165"
+  sha256 "232dabfbefbc11ab94c16ab7e5d05949742cfd9a09830b03d7829e4175eb3e98"
 
   url "https://downloads.planton.ai/client-apps/planton-os/desktop/#{version}/planton-os-desktop-#{version}-universal-macos.dmg"
   name "Planton OS"
