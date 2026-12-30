@@ -1,27 +1,27 @@
 class PlantonOs < Formula
   desc "Planton OS CLI"
   homepage "https://planton.ai"
-  version "v0.0.178"
+  version "v0.0.179"
 
   on_macos do
     on_arm do
-      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.178/planton-os-v0.0.178-darwin-arm64"
-      sha256 "ae8e3409f8cb7ba80ea0b56df5b2b278225b5e4493da5658da1cd0dc8c6a724f"
+      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.179/planton-os-v0.0.179-darwin-arm64"
+      sha256 "ea2eac9944f89c3267409629454a08d81519b8190eb6cf008fe62deacc11d08d"
     end
     on_intel do
-      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.178/planton-os-v0.0.178-darwin-amd64"
-      sha256 "667c2bdae894e0a86e14231a54d5cade591cb491ee858646d3d4f7c44cd8f883"
+      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.179/planton-os-v0.0.179-darwin-amd64"
+      sha256 "2b552bab4bce00ae1fb3a48c86a5ed6f52772ebce2c34b847e08bf35da36303b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.178/planton-os-v0.0.178-linux-arm64"
-      sha256 "2fb2b7e28c719848b96b86c95b448b2138d9b4839814ea6e6a9466b564efbc0e"
+      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.179/planton-os-v0.0.179-linux-arm64"
+      sha256 "d8b44dcddd26b496fd7e26a1a97351a87a81890127e741635db6cc75ecc921a5"
     end
     on_intel do
-      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.178/planton-os-v0.0.178-linux-amd64"
-      sha256 "4ce0fe4fecad4a14b5a1189d25284d7fdeb8e7d7ccb6437832dc58e40e462ff0"
+      url "https://downloads.planton.ai/client-apps/planton-os/cli/v0.0.179/planton-os-v0.0.179-linux-amd64"
+      sha256 "b21563c964196dc4bba89ff546634d75329ab3d724a26d0d01c8e297986effd2"
     end
   end
 
