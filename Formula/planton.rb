@@ -1,5 +1,5 @@
 class Planton < Formula
-  version "v0.0.180-cli.20270101.0"
+  version "v0.0.180-cli.20270102.0"
   desc "Planton CLI for deploying and managing your cloud infrastructure"
   homepage "https://planton.app"
   os_arch = `arch`
